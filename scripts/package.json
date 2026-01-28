@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "async": "^2.2.0",
-    "requestretry" : "^1.12.0" 
+    "requestretry" : "^8.0.0" 
   },
   "author": "",
   "license": "MIT"
